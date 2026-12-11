@@ -1,0 +1,2816 @@
+
+Loading older messages…
+now amke a promfor a full professionl admin panl and all acess number and passcode soo oon
+Here is a comprehensive CribeBase Super Admin Panel prompt for Bolt AI. It covers full administrative access, secure admin login, user management, payments, storage plans, database controls, security monitoring, and system-wide settings.
+
+For security, the administrator's private phone number and passcode must be configured through secure server-side environment secrets—not hardcoded into the website or exposed to users.
+
+CRIBEBASE — ULTIMATE ENTERPRISE SUPER ADMIN PANEL
+Complete Admin Dashboard, Root-Level Management & Security Control System
+Build a fully functional, professional, enterprise-grade Super Admin Panel for CribeBase, a cloud storage platform.
+
+Founder, Owner & Original Concept Creator: ROCANUL HASSAN
+Developed, Designed & Managed By: ROCANUL HASSAN
+
+This must be a real working administration system connected to the production database and storage infrastructure. Do not create a static dashboard, fake statistics, demo buttons, or simulated functionality.
+
+1. SUPER ADMIN AUTHENTICATION
+Create a separate, highly secure administrator login portal.
+
+Administrator login
+Admin phone number.
+
+Numeric passcode.
+
+Secure server-side credential verification.
+
+Support a 5-digit numeric passcode if configured.
+
+Secure password/PIN hashing.
+
+Optional TOTP authenticator MFA.
+
+Login attempt rate limiting.
+
+Temporary account lockout after repeated failures.
+
+Session expiration and revocation.
+
+Secure logout.
+
+Login history.
+
+Device and IP information.
+
+Suspicious login detection.
+
+Reauthentication before critical operations.
+
+Credential provisioning
+Configure the initial Super Admin phone number and passcode using protected server-side environment secrets.
+
+Never place credentials in HTML, JavaScript, frontend configuration, source maps, public database tables, or browser storage.
+
+Never print or display the passcode in the admin dashboard.
+
+Provide a secure administrator bootstrap process.
+
+Allow credential rotation through a protected backend process.
+
+Do not allow ordinary users or other administrators to create themselves as Super Admins.
+
+Administrator roles
+Create a role-based access-control system:
+
+Super Admin — full authorized platform control.
+
+Administrator — operational management.
+
+Finance Admin — payment and revenue management.
+
+Support Admin — customer support.
+
+Security Admin — security monitoring.
+
+Read-only Auditor — view authorized reports and audit records.
+
+Only the Super Admin can grant or revoke privileged roles.
+
+2. SUPER ADMIN DASHBOARD
+Create a premium enterprise dashboard with real-time database-backed metrics.
+
+Display:
+
+Total registered users.
+
+Active users.
+
+Suspended accounts.
+
+New registrations today.
+
+Total files stored.
+
+Total folders.
+
+Total storage consumed.
+
+Total storage allocated.
+
+Available storage capacity.
+
+Uploads today.
+
+Downloads today.
+
+Failed uploads.
+
+Pending payment applications.
+
+Approved payments.
+
+Rejected payments.
+
+Total verified revenue.
+
+Active subscriptions.
+
+Expiring subscriptions.
+
+Database health.
+
+Storage provider health.
+
+API status.
+
+Security alerts.
+
+Backup status.
+
+Include interactive charts for:
+
+User growth.
+
+Storage consumption.
+
+Upload and download activity.
+
+Revenue trends.
+
+Subscription growth.
+
+Payment method usage.
+
+System errors.
+
+Every statistic must come from real database records or actual infrastructure monitoring. Show loading, unavailable, and error states instead of inventing data.
+
+3. COMPLETE USER MANAGEMENT
+Create a dedicated user management center.
+
+Features:
+
+View all registered users.
+
+Search by name, phone, email, and user ID.
+
+Filter by account status.
+
+View registration date.
+
+View account activity.
+
+View assigned storage quota.
+
+View used and remaining storage.
+
+View purchased plans.
+
+View payment application history.
+
+View login history and authorized device/session metadata.
+
+Suspend and reactivate accounts.
+
+Revoke all active sessions.
+
+Force secure account recovery.
+
+Change account status.
+
+Add administrative notes.
+
+Export authorized user reports.
+
+Important:
+
+Never reveal user PINs or passwords.
+
+Never provide administrators with unrestricted access to private user files, photos, videos, documents, or Secure Vault contents.
+
+Do not allow an administrator to impersonate users without a separately authorized, audited support mechanism.
+
+Log every sensitive administrative action.
+
+4. STORAGE MANAGEMENT CENTER
+Build a complete storage administration interface.
+
+Display:
+
+Total storage provisioned.
+
+Storage consumed.
+
+Remaining infrastructure capacity.
+
+Storage per user.
+
+Largest storage consumers.
+
+Upload activity.
+
+Failed upload sessions.
+
+Abandoned upload reservations.
+
+Storage reconciliation status.
+
+Administrative controls:
+
+Grant additional storage.
+
+Remove storage entitlements where legally and operationally appropriate.
+
+Correct quota errors through audited transactions.
+
+Inspect upload failure metadata.
+
+Retry failed processing jobs.
+
+Clean expired temporary uploads.
+
+Configure upload limits according to actual provider capabilities.
+
+Monitor storage bucket health.
+
+Run metadata-to-storage consistency checks.
+
+Never delete user files simply because an administrator changes a quota. Prevent new uploads when the user exceeds their permitted quota.
+
+5. DYNAMIC SUBSCRIPTION & PLAN MANAGER
+Create a complete plan management system.
+
+Super Admin can:
+
+Create new plans.
+
+Edit plans.
+
+Duplicate plans.
+
+Publish and unpublish plans.
+
+Activate and deactivate plans.
+
+Archive plans.
+
+Set storage capacity.
+
+Set price in BDT.
+
+Set billing duration.
+
+Set promotional prices.
+
+Set offer start and end dates.
+
+Set purchase limits.
+
+Set plan features.
+
+Change display order.
+
+The plan manager must support unlimited configurable plan records subject to infrastructure limits.
+
+Existing purchases must retain their original immutable purchase snapshots. Editing a plan must not silently change existing customers' historical prices or entitlements.
+
+Users should see published plans automatically without requiring a frontend redeployment.
+
+6. PAYMENT & FINANCE CONTROL CENTER
+Create a real manual payment verification system.
+
+Supported payment methods must be configurable:
+
+bKash
+
+Nagad
+
+Rocket
+
+PathaoPay
+
+CellFin
+
+MuktoPay
+
+TallyPay
+
+Features:
+
+View payment applications.
+
+View submitted amounts.
+
+View transaction IDs.
+
+View payment method.
+
+View submission timestamps.
+
+View optional payment evidence.
+
+Approve or reject applications.
+
+Record rejection reasons.
+
+Search transaction IDs.
+
+Detect duplicate transaction IDs.
+
+View payment history.
+
+Export financial reports.
+
+Configure payment receiving numbers.
+
+View verified revenue and pending amounts.
+
+Approval must be a secure server-side transaction:
+
+Verify payment evidence against the merchant/payment account records.
+
+Check that the transaction has not already been used.
+
+Confirm the correct user and amount.
+
+Approve the application.
+
+Update the user's storage entitlement atomically.
+
+Record the storage ledger entry.
+
+Create an immutable audit record.
+
+Notify the user.
+
+Never grant storage based solely on an uploaded screenshot or an unverified transaction ID.
+
+7. DATABASE ADMINISTRATION & HEALTH
+Build a database monitoring interface.
+
+Display:
+
+Database connection status.
+
+Database availability.
+
+Query latency.
+
+Error rates.
+
+Table record counts.
+
+Database size where supported.
+
+Connection usage.
+
+RLS status.
+
+Failed background jobs.
+
+Recent migration status.
+
+Administrative tools:
+
+Inspect authorized database health.
+
+Review schema and migration status.
+
+View database errors.
+
+Monitor slow queries where supported.
+
+Verify indexes.
+
+Review backup status.
+
+Monitor storage synchronization.
+
+Export permitted operational reports.
+
+Security restrictions:
+
+Never expose service-role keys.
+
+Never provide browser-based unrestricted SQL execution.
+
+Never allow the frontend to bypass RLS.
+
+Restrict destructive database operations to a protected backend process with confirmation and audit logging.
+
+8. SECURITY & ACCESS CONTROL CENTER
+Create a professional security command center.
+
+Monitor:
+
+Failed login attempts.
+
+Suspicious login patterns.
+
+Unusual session activity.
+
+Repeated payment transaction IDs.
+
+Upload abuse.
+
+Excessive API requests.
+
+Unauthorized access attempts.
+
+Session conflicts.
+
+Privilege changes.
+
+RLS policy failures.
+
+Security alerts.
+
+Controls:
+
+Revoke suspicious sessions.
+
+Suspend compromised accounts.
+
+Require account recovery.
+
+Revoke compromised administrator access.
+
+Review audit logs.
+
+Configure rate limits.
+
+Configure session expiration.
+
+Configure security notification rules.
+
+Do not automatically block every account sharing an IP address. Shared networks and mobile carrier NAT can cause multiple legitimate users to share IP addresses.
+
+9. ANNOUNCEMENT & PLATFORM CONTROL
+Allow authorized administrators to:
+
+Publish announcements.
+
+Schedule announcements.
+
+Send maintenance notices.
+
+Send security notifications.
+
+Send service interruption notices.
+
+Target all users or selected user groups.
+
+Configure notification expiration.
+
+View delivery status where supported.
+
+Global platform settings:
+
+Enable or disable new registrations.
+
+Enable or disable uploads.
+
+Enable or disable new payment submissions.
+
+Configure maintenance mode.
+
+Configure maximum upload size within provider limits.
+
+Configure recycle-bin retention.
+
+Configure supported file types.
+
+Configure user storage alerts.
+
+Configure platform name and branding.
+
+Configure support contacts.
+
+Every global change must be logged.
+
+10. SUPPORT & CUSTOMER SERVICE
+Build a dedicated support management center.
+
+Features:
+
+View support tickets.
+
+Search by ticket ID or user.
+
+Assign tickets to support administrators.
+
+Change ticket status.
+
+Add internal notes.
+
+Reply to users.
+
+Track response times.
+
+View ticket history.
+
+Filter urgent requests.
+
+Export support reports.
+
+Support administrators must not gain unrestricted access to private user files.
+
+11. AUDIT LOG & ADMINISTRATOR ACTIVITY
+Create an immutable administrative audit system.
+
+Record:
+
+Administrator ID.
+
+Administrator role.
+
+Action performed.
+
+Target record.
+
+Previous value where appropriate.
+
+New value where appropriate.
+
+Timestamp.
+
+Request IP.
+
+Session identifier.
+
+Operation result.
+
+Log:
+
+User suspension.
+
+Storage changes.
+
+Plan creation and edits.
+
+Payment approvals and rejections.
+
+Role changes.
+
+Admin login events.
+
+Global settings changes.
+
+Session revocations.
+
+Security configuration changes.
+
+Only authorized users may view audit records. Ordinary administrators must not be able to modify or delete audit history.
+
+12. BACKUP & RECOVERY CENTER
+Provide operational backup monitoring.
+
+Features:
+
+Display last successful backup.
+
+Display backup status.
+
+Display backup failures.
+
+Configure backup schedules where supported.
+
+Monitor database backup health.
+
+Monitor file-storage backup health.
+
+Record restoration events.
+
+Provide a protected disaster recovery procedure.
+
+Do not display a backup as successful unless the provider confirms it. Database backups and object-storage backups must be treated as separate systems.
+
+13. ADMIN SETTINGS
+Create a complete settings center with sections:
+
+Administrator profile.
+
+Authentication and MFA.
+
+Admin roles and permissions.
+
+Session management.
+
+Payment configuration.
+
+Subscription configuration.
+
+Storage configuration.
+
+Database monitoring.
+
+Security policies.
+
+Notifications.
+
+Branding.
+
+Language.
+
+Maintenance mode.
+
+Backup monitoring.
+
+Audit logs.
+
+Platform information.
+
+Require confirmation and, where appropriate, reauthentication for critical settings.
+
+14. PROFESSIONAL UI/UX DESIGN
+Build a world-class administration interface.
+
+Design direction:
+
+Premium enterprise SaaS.
+
+Clean white and dark themes.
+
+Professional typography.
+
+Collapsible sidebar.
+
+Responsive top navigation.
+
+Interactive data tables.
+
+Advanced search and filters.
+
+Pagination.
+
+Charts and metric cards.
+
+Professional icons.
+
+Notification center.
+
+Confirmation dialogs.
+
+Loading skeletons.
+
+Clear error messages.
+
+Mobile-friendly layout.
+
+Sidebar:
+
+Overview
+
+Users
+
+Storage
+
+Subscriptions
+
+Payments
+
+Finance
+
+Database Health
+
+Security Center
+
+Administrators & Roles
+
+Announcements
+
+Support
+
+Audit Logs
+
+Backups
+
+System Settings
+
+About CribeBase
+
+Add a visible environment indicator showing Production, Staging, or Development.
+
+15. DATABASE & BACKEND REQUIREMENTS
+Use the existing CribeBase database schema. Extend it safely rather than creating conflicting duplicate tables.
+
+Ensure:
+
+Proper foreign keys.
+
+Appropriate indexes.
+
+Unique constraints.
+
+Transaction-safe operations.
+
+Server-side authorization.
+
+RLS on all applicable tables.
+
+Secure RPC/backend functions.
+
+Role-based permissions.
+
+Audit logging.
+
+Immutable financial and entitlement records.
+
+Safe migrations.
+
+Error handling.
+
+Use Supabase Auth, PostgreSQL, and private Supabase Storage buckets where configured.
+
+Never put privileged secrets in frontend code.
+
+16. TESTING & COMPLETION REQUIREMENTS
+Before declaring the admin panel complete, test:
+
+Admin login and logout.
+
+Invalid passcodes.
+
+Rate limiting.
+
+MFA.
+
+Session expiration.
+
+Role-based permissions.
+
+User suspension.
+
+Session revocation.
+
+Storage entitlement changes.
+
+Plan creation and editing.
+
+Payment approval and rejection.
+
+Duplicate transaction detection.
+
+RLS protection.
+
+Audit log creation.
+
+Announcement publishing.
+
+Backup status reporting.
+
+Mobile and desktop responsiveness.
+
+Every button must perform its intended action.
+
+Do not use fake data or placeholder functionality in production.
+
+If a required infrastructure capability is not configured, identify the missing provider, credentials, permission, or setup step instead of pretending it works.
+
+FINAL OWNERSHIP & COPYRIGHT
+Display the following in the admin login page, dashboard footer, and About section:
+
+CribeBase
+
+Owned, Founded & Managed By: ROCANUL HASSAN
+
+Developed & Designed By: ROCANUL HASSAN
+
+© 2026 CribeBase. All Rights Reserved.
+
+FINAL INSTRUCTION TO BOLT AI
+Build this as a real, production-oriented Super Admin system integrated with the existing CribeBase application.
+
+Do not break existing user accounts, file uploads, storage entitlements, subscriptions, payments, or database records.
+
+Inspect the existing codebase first. Reuse existing authentication, database tables, storage services, and components where appropriate. Implement missing functionality systematically.
+
+Prioritize security, real functionality, data integrity, and professional user experience over decorative design.
+
+Important: Your Super Admin credentials should be provisioned privately on the backend. The admin panel should never reveal the actual passcode, even to another administrator.
+
+and make all the action of by admin and the ultimale databast structure ,  and one alrat ting and super big bugs and problem is it can cont dicated the ip address and i said one singel  dacitaded one ip address one account only,    and so biggest brombel the i can not upload any long like 600gb vedio,  on 50++ gb pdf ,  make the syest batabase like that , user can upload nay size file until full this account dedicated storage accrofing ,   make  a database structure for this picture , so on ,    also more enhance syestem , share with me and by me options ,  so on , and promt for more security maxium bit RLS level security protocol ,
+
+Worked for 12s
+I’ll extend the CribeBase specification in four major areas: complete admin action controls, a scalable database and file-storage architecture, strict IP/account enforcement, and large-file uploads with resumable transfers.
+
+Two important technical points must be built into the prompt:
+
+A database should store file metadata, permissions, ownership, versions and upload records—not the actual 600 GB video or 50 GB PDF. Those files belong in object storage.
+
+One public IP does not always mean one person or one device. Mobile networks, offices and shared Wi-Fi can put many legitimate users behind the same IP. I’ll include your strict one-IP/one-account rule as a configurable enforcement policy, with an explicit warning and controlled recovery so legitimate users aren't permanently locked out.
+
+The large-upload issue needs an infrastructure change, not just a database change. Supabase currently documents a maximum individual file size of 500 GB on Pro and Team plans, with larger files requiring a custom Enterprise arrangement. Its resumable uploads use TUS, which supports pausing, retrying and resuming interrupted transfers. A 600 GB file therefore needs a storage provider/configuration that explicitly supports at least 600 GB per object, or a suitable multipart S3-compatible storage backend. 
+
+Supabase Docs
++2
+
+The prompt below tells Bolt to build that architecture, preserve each user's purchased storage quota, and never claim that an upload works until it has been tested end to end.
+
+CRIBEBASE — ULTIMATE ENTERPRISE PLATFORM UPGRADE
+Super Admin Full Control + Advanced Database Architecture + Massive File Uploads + IP Enforcement + Maximum Security + Sharing System
+Project: CribeBase
+Founder & Owner: ROCANUL HASSAN
+Developer: ROCANUL HASSAN
+Platform: Enterprise Cloud Storage SaaS
+Architecture: Full-stack, production-oriented, scalable cloud storage platform.
+
+CRITICAL INSTRUCTION
+Inspect the complete existing CribeBase codebase before changing anything.
+
+Identify every existing bug, broken feature, database problem, authentication problem, upload limitation, missing RLS policy, and incomplete admin action.
+
+Do not simply redesign the frontend.
+
+Fix the actual backend, database, storage architecture, authentication, permissions, and business logic.
+
+Preserve existing user accounts, files, subscriptions, payment history, and storage entitlements.
+
+Do not delete existing data during migrations.
+
+Every action must work with the real database and infrastructure.
+
+PART 1 — COMPLETE SUPER ADMIN CONTROL
+Build a fully functional Super Admin Control Center.
+
+The Super Admin must have full authorized operational control over the CribeBase platform.
+
+A. Admin overview
+Display live database-backed statistics:
+
+Total registered accounts.
+
+Active accounts.
+
+Suspended accounts.
+
+New accounts today.
+
+Total files.
+
+Total folders.
+
+Total stored data.
+
+Total allocated user storage.
+
+Available storage capacity.
+
+Active subscriptions.
+
+Expired subscriptions.
+
+Pending payments.
+
+Approved payments.
+
+Rejected payments.
+
+Verified revenue.
+
+Upload traffic.
+
+Download traffic.
+
+Failed uploads.
+
+Active upload sessions.
+
+Database health.
+
+Storage provider health.
+
+API health.
+
+Security incidents.
+
+Backup status.
+
+All statistics must be real. Never use fabricated or hardcoded production data.
+
+B. All admin actions must work
+Create actual backend-connected actions for:
+
+User management
+
+Create an account through an authorized administrative process.
+
+Suspend an account.
+
+Reactivate an account.
+
+Permanently delete an account through a protected deletion workflow.
+
+Revoke user sessions.
+
+Force account recovery.
+
+Reset account access through a verified recovery process.
+
+View account activity.
+
+View account storage usage.
+
+View subscription history.
+
+Add internal administrative notes.
+
+Export authorized account reports.
+
+Storage management
+
+Increase a user's quota.
+
+Decrease a user's quota subject to existing data and entitlement rules.
+
+Correct storage calculation errors.
+
+Reconcile storage usage.
+
+Review failed upload sessions.
+
+Cancel abandoned upload reservations.
+
+Restore deleted files when authorized by the owner or applicable recovery policy.
+
+Configure storage retention policies.
+
+Payments
+
+Approve payments.
+
+Reject payments.
+
+Record rejection reasons.
+
+Review transaction IDs.
+
+Detect duplicate transactions.
+
+Update payment receiving numbers.
+
+Export payment reports.
+
+Subscriptions
+
+Create plans.
+
+Edit plans.
+
+Publish plans.
+
+Unpublish plans.
+
+Archive plans.
+
+Activate and deactivate plans.
+
+Create promotional plans.
+
+Change plan pricing.
+
+Change storage allocation.
+
+Review existing subscriptions.
+
+Platform operations
+
+Enable maintenance mode.
+
+Disable maintenance mode.
+
+Disable new registrations.
+
+Enable new registrations.
+
+Temporarily disable uploads.
+
+Temporarily disable payment applications.
+
+Publish announcements.
+
+Manage support tickets.
+
+Manage administrator roles.
+
+Revoke administrator sessions.
+
+Monitor security alerts.
+
+Review database and storage health.
+
+Every administrative action must:
+
+Verify the administrator's server-side role.
+
+Verify permission for the specific action.
+
+Validate the request.
+
+Execute through a protected backend operation.
+
+Record an audit event.
+
+Return a real success or failure response.
+
+Update the interface using the actual result.
+
+No decorative buttons. No fake actions.
+
+C. Administrator permission levels
+Create these roles:
+
+Super Admin.
+
+Administrator.
+
+Finance Administrator.
+
+Storage Administrator.
+
+Security Administrator.
+
+Support Administrator.
+
+Read-only Auditor.
+
+Use granular permissions rather than trusting the role name alone.
+
+Only the Super Admin can grant Super Admin privileges.
+
+Never expose administrator PINs, passwords, recovery codes, or secret environment values.
+
+PART 2 — STRICT ONE IP ADDRESS, ONE ACCOUNT POLICY
+Required policy
+I want CribeBase to enforce:
+
+ONE REGISTERED PUBLIC IP ADDRESS = ONE ACCOUNT.
+
+Build a strict IP registration policy.
+
+Registration procedure
+When someone creates a new account:
+
+Obtain the connecting public IP from the trusted backend or reverse proxy.
+
+Validate the IP address.
+
+Normalize IPv4 and IPv6 addresses.
+
+Check the IP registration registry.
+
+Check whether the IP has already been assigned to an existing account.
+
+If the IP is already assigned, reject registration under the strict policy.
+
+If it is not assigned, create the account and IP assignment atomically.
+
+Record the assignment and its timestamp.
+
+Never trust a user-submitted IP address or a browser-provided IP header.
+
+Only trust forwarding headers from explicitly configured trusted proxies.
+
+Database enforcement
+Create an ip_account_bindings table.
+
+Enforce a unique constraint on the normalized IP address for active bindings.
+
+The database must prevent two accounts from claiming the same active IP address even if two registration requests arrive simultaneously.
+
+Store:
+
+Binding ID.
+
+User ID.
+
+Normalized IP address.
+
+IP version.
+
+First registered timestamp.
+
+Last observed timestamp.
+
+Binding status.
+
+Release timestamp.
+
+Release reason.
+
+Admin override reference.
+
+Login enforcement
+At login:
+
+Check the user's account status.
+
+Check the IP binding.
+
+Compare the observed public IP against the registered binding.
+
+Apply the configured strict IP policy.
+
+Record failed or suspicious login attempts.
+
+Revoke or challenge sessions when policy violations occur.
+
+Notify the account owner about unusual IP changes.
+
+IP change recovery
+Because IP addresses can change through ISPs, mobile networks, VPNs, and dynamic addressing, build a secure IP change process:
+
+Verify the account owner's identity.
+
+Require an approved recovery process.
+
+Record the previous IP.
+
+Record the new IP.
+
+Release the previous binding only after successful verification.
+
+Record the administrator or automated process responsible.
+
+Preserve the complete history.
+
+Super Admin controls
+Create:
+
+Strict IP policy ON/OFF.
+
+One IP per account ON/OFF.
+
+IP binding review.
+
+IP conflict alerts.
+
+IP reassignment.
+
+Manual exception management.
+
+IP history.
+
+Suspicious IP activity.
+
+IP lock and release.
+
+Important implementation requirement: Enforce the one-IP-one-account rule as a configurable policy, not as a claim that IP identifies a unique human. Shared Wi-Fi, offices, schools, households and mobile carrier NAT can cause legitimate users to share an IP. Make the policy warning visible to the Super Admin and provide an audited exception/recovery mechanism. Do not silently lock out legitimate users without a recovery route.
+
+Do not use a browser fingerprint as a substitute for a public IP address.
+
+PART 3 — MASSIVE FILE UPLOAD ENGINE
+CRITICAL: FIX THE CURRENT UPLOAD PROBLEM
+The current upload system cannot reliably upload very large files.
+
+Examples of required test cases:
+
+50 GB PDF.
+
+100 GB video.
+
+200 GB archive.
+
+500 GB video.
+
+600 GB video.
+
+The platform must support files up to the maximum individual object size actually supported by the configured storage provider.
+
+The user's storage quota is the account-level capacity limit. The provider's maximum object size is a separate infrastructure limit. Both must be checked.
+
+Do not impose an arbitrary 100 MB, 1 GB, 5 GB, or 10 GB application limit when the configured provider supports more.
+
+Do not promise unlimited individual file sizes if the storage provider cannot support them.
+
+A. Storage architecture
+Use PostgreSQL for:
+
+File metadata.
+
+File ownership.
+
+Folder relationships.
+
+Permissions.
+
+Storage usage.
+
+Upload sessions.
+
+File versions.
+
+Sharing.
+
+Activity history.
+
+Recycle bin.
+
+Quota accounting.
+
+Use dedicated object storage for the actual file bytes.
+
+Never store large video, PDF, image, or archive binary data inside PostgreSQL rows.
+
+Choose a provider that supports:
+
+Multipart uploads.
+
+Resumable uploads.
+
+Large individual objects.
+
+Part retry.
+
+Multipart completion.
+
+Multipart cancellation.
+
+Signed upload requests.
+
+Private objects.
+
+Signed downloads.
+
+Integrity verification.
+
+Lifecycle management.
+
+The storage provider must explicitly support the required individual object size.
+
+If using Supabase Storage, configure the global and bucket-level limits correctly and verify the subscription plan's maximum. Its documented Pro and Team maximum is 500 GB per file; 600 GB requires an appropriate custom arrangement or a different compatible backend. Do not assume a frontend change removes that limit.
+
+Prefer a provider adapter architecture so CribeBase can support:
+
+Supabase Storage.
+
+S3-compatible object storage.
+
+Other compatible enterprise object-storage services.
+
+Do not make the application dependent on one provider's proprietary upload API.
+
+B. Large-file upload technology
+Implement a robust upload manager using:
+
+TUS resumable uploads where supported.
+
+S3 multipart upload where supported.
+
+Direct-to-object-storage transfer.
+
+Signed, short-lived upload credentials.
+
+Configurable chunk/part sizes according to provider requirements.
+
+Parallel part uploads with configurable concurrency.
+
+Retry with exponential backoff.
+
+Pause and resume.
+
+Cancellation.
+
+Interrupted-upload recovery.
+
+Upload queue.
+
+Upload progress.
+
+Part-level progress.
+
+Network interruption detection.
+
+Final checksum validation.
+
+Never route hundreds of gigabytes through a small serverless function or a normal application request body.
+
+The backend should authorize and create upload sessions, then the browser should send data directly to the object storage provider using short-lived credentials.
+
+C. Upload interface
+Build a professional upload manager.
+
+Display:
+
+File name.
+
+File type.
+
+Total file size.
+
+Uploaded size.
+
+Remaining size.
+
+Percentage complete.
+
+Transfer speed.
+
+Estimated remaining time.
+
+Upload status.
+
+Current part.
+
+Retry count.
+
+Last error.
+
+Destination folder.
+
+Controls:
+
+Pause.
+
+Resume.
+
+Cancel.
+
+Retry.
+
+Remove from queue.
+
+Retry all failed uploads.
+
+Pause all.
+
+Resume all.
+
+Support drag and drop.
+
+Support multiple files and folders.
+
+Support large videos, images, PDFs, documents, ZIP/RAR archives, audio, presentations, and other permitted file types.
+
+Do not limit users to a fixed list of common file extensions unless a security policy requires it.
+
+D. Quota reservation
+Before starting an upload:
+
+Authenticate the user.
+
+Check account status.
+
+Check session validity.
+
+Verify upload permissions.
+
+Calculate the expected file size.
+
+Check available quota.
+
+Reserve the required quota atomically.
+
+Create the upload session.
+
+Issue short-lived upload authorization.
+
+After successful completion:
+
+Verify object existence.
+
+Verify actual object size.
+
+Verify checksum where supported.
+
+Finalize the upload.
+
+Convert reserved quota to used quota.
+
+Create file metadata.
+
+Record the activity event.
+
+If upload fails or is canceled:
+
+Release the reserved quota.
+
+Abort incomplete multipart uploads.
+
+Clean temporary parts according to provider rules.
+
+Preserve useful error details.
+
+Allow the user to retry.
+
+Prevent double counting when a client retries finalization.
+
+E. Upload reliability
+Implement:
+
+Network reconnection.
+
+Browser refresh recovery.
+
+Interrupted upload recovery.
+
+Expired upload token recovery.
+
+Storage provider error handling.
+
+Duplicate finalization protection.
+
+Idempotency keys.
+
+Upload session expiry.
+
+Scheduled cleanup.
+
+Storage reconciliation.
+
+Do not claim an upload succeeded until the storage provider confirms completion.
+
+Do not mark an incomplete file as a completed file.
+
+PART 4 — ADVANCED STORAGE QUOTA SYSTEM
+Every user gets their own storage entitlement.
+
+Example:
+
+Free account: 10 GB.
+
+Purchased account: 20 GB.
+
+Higher plan: 30 GB.
+
+Additional plans: dynamically created by administrators.
+
+The system must support larger future plans without code changes.
+
+Calculate:
+
+available_storage = total_storage - used_storage - reserved_storage
+
+Use integer byte values (BIGINT) for all sizes.
+
+Do not use floating-point numbers for storage accounting.
+
+Use a configurable display convention for GB and GiB.
+
+Required quota rules
+A user cannot exceed their quota.
+
+Two simultaneous uploads cannot reserve more quota than the user owns.
+
+A user cannot alter their own quota.
+
+A user cannot mark a failed upload as completed.
+
+Deleting a file must update usage correctly.
+
+Restoring a file must reserve or verify the required quota.
+
+A plan purchase must update entitlement atomically.
+
+Admin quota adjustments must create ledger entries.
+
+Historical storage transactions must not be overwritten.
+
+Build a scheduled reconciliation process to compare database usage against actual stored objects.
+
+PART 5 — COMPLETE FILE & FOLDER DATABASE STRUCTURE
+Create a normalized and indexed database architecture.
+
+Use UUID primary keys where appropriate.
+
+Use BIGINT for byte sizes and precise financial types for money.
+
+Use UTC timestamps.
+
+Use foreign keys, constraints, indexes and appropriate deletion rules.
+
+A. Identity and user accounts
+profiles
+id
+
+full_name
+
+phone_number
+
+email
+
+avatar_file_id
+
+account_status
+
+preferred_language
+
+timezone
+
+created_at
+
+updated_at
+
+deleted_at
+
+user_security
+user_id
+
+pin_hash
+
+pin_updated_at
+
+failed_login_attempts
+
+locked_until
+
+recovery_status
+
+mfa_enabled
+
+updated_at
+
+Never store the raw PIN.
+
+user_roles
+id
+
+user_id
+
+role_id
+
+granted_by
+
+created_at
+
+roles
+id
+
+role_name
+
+description
+
+is_system_role
+
+created_at
+
+permissions
+id
+
+permission_code
+
+description
+
+role_permissions
+role_id
+
+permission_id
+
+user_sessions
+id
+
+user_id
+
+session_token_hash
+
+device_name
+
+device_type
+
+browser
+
+operating_system
+
+ip_address
+
+created_at
+
+last_activity_at
+
+expires_at
+
+revoked_at
+
+login_history
+id
+
+user_id
+
+ip_address
+
+device_information
+
+login_status
+
+failure_reason
+
+created_at
+
+B. IP registration and enforcement
+ip_account_bindings
+id
+
+user_id
+
+normalized_ip
+
+ip_version
+
+binding_status
+
+first_registered_at
+
+last_observed_at
+
+released_at
+
+release_reason
+
+created_at
+
+ip_binding_history
+id
+
+user_id
+
+previous_ip
+
+new_ip
+
+change_reason
+
+verification_method
+
+approved_by
+
+created_at
+
+ip_security_events
+id
+
+user_id
+
+observed_ip
+
+event_type
+
+severity
+
+action_taken
+
+created_at
+
+Use a unique database constraint on normalized active IP bindings.
+
+Implement concurrent-safe registration and reassignment transactions.
+
+C. Folder and file records
+folders
+id
+
+user_id
+
+parent_folder_id
+
+folder_name
+
+description
+
+folder_color
+
+is_starred
+
+created_at
+
+updated_at
+
+deleted_at
+
+files
+id
+
+user_id
+
+folder_id
+
+original_name
+
+normalized_name
+
+storage_provider
+
+storage_bucket
+
+storage_key
+
+object_version_id
+
+mime_type
+
+file_extension
+
+file_category
+
+file_size_bytes BIGINT
+
+checksum_algorithm
+
+checksum_value
+
+upload_status
+
+is_starred
+
+is_trashed
+
+created_at
+
+updated_at
+
+deleted_at
+
+file_versions
+id
+
+file_id
+
+user_id
+
+version_number
+
+storage_provider
+
+storage_bucket
+
+storage_key
+
+object_version_id
+
+file_size_bytes BIGINT
+
+checksum_value
+
+created_at
+
+file_metadata
+id
+
+file_id
+
+metadata_key
+
+metadata_value
+
+created_at
+
+file_tags
+id
+
+user_id
+
+tag_name
+
+tag_color
+
+created_at
+
+file_tag_assignments
+file_id
+
+tag_id
+
+user_id
+
+file_favorites
+id
+
+user_id
+
+file_id
+
+created_at
+
+file_activity
+id
+
+user_id
+
+file_id
+
+folder_id
+
+activity_type
+
+metadata
+
+created_at
+
+D. Upload infrastructure
+upload_sessions
+id
+
+user_id
+
+file_id
+
+original_file_name
+
+expected_size_bytes BIGINT
+
+transferred_size_bytes BIGINT
+
+reserved_size_bytes BIGINT
+
+storage_provider
+
+upload_protocol
+
+provider_upload_id
+
+upload_status
+
+checksum_algorithm
+
+expected_checksum
+
+idempotency_key
+
+expires_at
+
+completed_at
+
+created_at
+
+updated_at
+
+upload_parts
+id
+
+upload_session_id
+
+part_number
+
+provider_part_id
+
+part_size_bytes BIGINT
+
+checksum
+
+part_status
+
+uploaded_at
+
+upload_failures
+id
+
+upload_session_id
+
+error_code
+
+error_message
+
+retry_count
+
+created_at
+
+storage_usage
+user_id
+
+base_storage_bytes BIGINT
+
+purchased_storage_bytes BIGINT
+
+total_storage_bytes BIGINT
+
+used_storage_bytes BIGINT
+
+reserved_storage_bytes BIGINT
+
+updated_at
+
+storage_ledger
+id
+
+user_id
+
+transaction_type
+
+storage_change_bytes BIGINT
+
+previous_capacity_bytes BIGINT
+
+new_capacity_bytes BIGINT
+
+reference_type
+
+reference_id
+
+created_at
+
+E. Sharing and collaboration
+file_shares
+id
+
+file_id
+
+owner_id
+
+shared_with_user_id
+
+permission
+
+created_at
+
+expires_at
+
+revoked_at
+
+folder_shares
+id
+
+folder_id
+
+owner_id
+
+shared_with_user_id
+
+permission
+
+created_at
+
+expires_at
+
+revoked_at
+
+share_links
+id
+
+owner_id
+
+resource_type
+
+resource_id
+
+token_hash
+
+password_hash
+
+permission
+
+expires_at
+
+download_limit
+
+download_count
+
+allow_download
+
+allow_preview
+
+revoked_at
+
+created_at
+
+share_activity
+id
+
+share_id
+
+actor_user_id
+
+activity_type
+
+created_at
+
+file_comments
+id
+
+file_id
+
+user_id
+
+comment_text
+
+created_at
+
+updated_at
+
+file_access_requests
+id
+
+resource_type
+
+resource_id
+
+owner_id
+
+requester_id
+
+requested_permission
+
+request_status
+
+created_at
+
+reviewed_at
+
+F. Recycle bin and recovery
+recycle_bin
+id
+
+user_id
+
+resource_type
+
+resource_id
+
+original_parent_id
+
+deleted_at
+
+permanent_deletion_at
+
+restored_at
+
+deletion_jobs
+id
+
+user_id
+
+resource_type
+
+resource_id
+
+job_status
+
+scheduled_at
+
+completed_at
+
+G. Subscription and payments
+Keep the existing CribeBase subscription and payment architecture. Extend it without duplicating existing tables.
+
+Required entities:
+
+subscription_plans
+
+subscription_plan_versions
+
+subscription_features
+
+user_subscriptions
+
+subscription_applications
+
+payment_transactions
+
+payment_methods
+
+storage_ledger
+
+subscription_plan_audit_logs
+
+Every payment approval and storage entitlement change must be transaction-safe and auditable.
+
+H. Security and administration
+Required entities:
+
+admin_accounts
+
+roles
+
+permissions
+
+role_permissions
+
+admin_audit_logs
+
+security_alerts
+
+system_settings
+
+system_announcements
+
+notifications
+
+support_tickets
+
+system_health_snapshots
+
+backup_history
+
+background_jobs
+
+Use appropriate indexes for:
+
+user_id
+
+folder_id
+
+file_id
+
+created_at
+
+upload_status
+
+payment transaction ID
+
+normalized IP address
+
+subscription status
+
+storage provider object keys
+
+Use composite indexes where they improve common queries.
+
+Do not create unnecessary indexes on every column.
+
+PART 6 — SHARE WITH ME / SHARED BY ME
+Build a complete Google Drive-style sharing system.
+
+Add these sections to the user sidebar:
+
+My Drive.
+
+Shared with me.
+
+Shared by me.
+
+Shared links.
+
+Recent.
+
+Starred.
+
+Recycle Bin.
+
+Secure Vault.
+
+Uploads.
+
+A. Shared with me
+Show files and folders shared by other CribeBase users.
+
+Display:
+
+Resource name.
+
+Owner.
+
+Shared date.
+
+Permission.
+
+Expiration.
+
+File size.
+
+Last activity.
+
+Allow actions based on permission:
+
+Preview.
+
+Download.
+
+Comment.
+
+Copy to My Drive where permitted.
+
+Request higher access.
+
+Remove from my shared view.
+
+Removing an item from the recipient's view must not delete the owner's original file.
+
+B. Shared by me
+Show everything the current user has shared.
+
+Allow:
+
+View recipients.
+
+Change permissions.
+
+Revoke access.
+
+Set expiration.
+
+Create a share link.
+
+Disable a share link.
+
+View access activity.
+
+Change download permissions.
+
+C. Share with another CribeBase user
+Allow sharing using:
+
+Phone number.
+
+Verified email.
+
+CribeBase account ID.
+
+Permission types:
+
+Viewer.
+
+Commenter.
+
+Editor.
+
+The owner must remain in control.
+
+D. Public or private share links
+Generate secure, random, high-entropy tokens.
+
+Never expose sequential file IDs as secret share tokens.
+
+Support:
+
+Password protection.
+
+Expiration date.
+
+Download restrictions.
+
+Preview-only access.
+
+Download limits.
+
+Link revocation.
+
+Store token hashes instead of raw permanent share secrets.
+
+All access must be checked on the server.
+
+Never make private storage buckets public just to enable sharing.
+
+PART 7 — COMPLETE FILE MANAGEMENT EXPERIENCE
+Create a polished file-management system.
+
+Support:
+
+Upload.
+
+Download.
+
+Preview.
+
+Rename.
+
+Move.
+
+Copy.
+
+Duplicate.
+
+Delete.
+
+Restore.
+
+Permanent deletion.
+
+Star and unstar.
+
+Tags.
+
+File versions.
+
+Folder creation.
+
+Nested folders.
+
+Search.
+
+Sorting.
+
+Grid view.
+
+List view.
+
+Breadcrumb navigation.
+
+Multi-select.
+
+Bulk download.
+
+Bulk move.
+
+Bulk delete.
+
+Bulk share.
+
+Recent files.
+
+Storage usage by category.
+
+For images:
+
+Image thumbnails.
+
+Full-screen preview.
+
+Image metadata where available.
+
+Gallery view.
+
+For videos:
+
+Video preview where supported.
+
+Duration and resolution metadata.
+
+Streaming or range-based playback where supported.
+
+Download original.
+
+For PDFs:
+
+PDF preview.
+
+Page navigation.
+
+Download original.
+
+Large-document handling without loading the entire document into browser memory.
+
+For documents:
+
+Safe preview where supported.
+
+Download original.
+
+Preserve original file integrity.
+
+Do not automatically execute uploaded HTML, scripts, executables, or unknown file types.
+
+PART 8 — SECURE VAULT
+Build a private Secure Vault.
+
+Requirements:
+
+Separate vault access verification.
+
+Additional encryption and key management design.
+
+Private storage.
+
+No public links by default.
+
+Strict owner-only authorization.
+
+Optional recovery configuration.
+
+Vault activity logs.
+
+Protected downloads.
+
+No administrator browsing of private vault content.
+
+Do not claim end-to-end encryption unless encryption and key management genuinely implement it.
+
+PART 9 — MAXIMUM RLS AND SECURITY ARCHITECTURE
+Implement defense in depth.
+
+Do not describe security as merely enabling RLS.
+
+A. PostgreSQL RLS
+Enable RLS on every applicable user-owned table.
+
+Policies must enforce:
+
+A user can read their own profile.
+
+A user can update only permitted profile fields.
+
+A user can access only their own private files.
+
+A user can access only their own private folders.
+
+A user cannot change their storage quota.
+
+A user cannot alter payment verification status.
+
+A user cannot approve their own payment.
+
+A user cannot grant themselves administrator privileges.
+
+A user cannot modify another user's account.
+
+A recipient can access a shared resource only while the share is valid and permission permits the action.
+
+A revoked share grants no further access.
+
+Expired share links grant no further access.
+
+Use auth.uid() and server-validated role information.
+
+Do not trust role names, user IDs, permissions, storage paths, or quota values supplied by the browser.
+
+B. Storage security
+Use private buckets.
+
+Separate buckets by purpose where appropriate:
+
+user-files
+
+user-avatars
+
+payment-evidence
+
+temporary-uploads
+
+secure-vault
+
+system-assets
+
+Use user-isolated object paths.
+
+Enforce ownership and access policies at the storage layer.
+
+Use short-lived signed URLs.
+
+Never expose service-role or secret storage keys to the browser.
+
+C. Backend security
+Implement:
+
+Server-side authorization.
+
+Strict request validation.
+
+CSRF protections where applicable.
+
+Secure HTTP headers.
+
+Rate limiting.
+
+Secure cookie configuration.
+
+Session rotation.
+
+Session revocation.
+
+MFA for privileged users.
+
+Password/PIN hashing.
+
+Secret management.
+
+Input sanitization.
+
+Audit logging.
+
+Idempotency.
+
+Safe error handling.
+
+Database transaction boundaries.
+
+Do not leak stack traces, private database details, storage keys, or credentials to ordinary users.
+
+D. File security
+Validate:
+
+File size.
+
+MIME type.
+
+File extension.
+
+Actual file signature where practical.
+
+Object ownership.
+
+Storage path.
+
+Upload session.
+
+Checksum.
+
+Do not trust the browser's MIME type.
+
+Use malware scanning or a configurable scanning integration for uploaded files where infrastructure permits. Quarantine suspicious files until scanning is complete.
+
+Do not execute user-uploaded content on the application server.
+
+E. Admin security
+Every privileged admin endpoint must independently verify the admin's role and permission.
+
+Hiding an admin button in the frontend is not security.
+
+Require reauthentication for:
+
+Changing admin credentials.
+
+Granting privileged roles.
+
+Changing payment configuration.
+
+Changing storage provider settings.
+
+Deleting accounts.
+
+Permanent file deletion.
+
+Disabling security controls.
+
+Changing IP enforcement policy.
+
+PART 10 — BACKUP, RECOVERY AND SYSTEM MONITORING
+Build an operational monitoring center.
+
+Monitor:
+
+Database health.
+
+Storage health.
+
+Upload service health.
+
+API health.
+
+Background jobs.
+
+Upload queue.
+
+Failed uploads.
+
+Abandoned multipart uploads.
+
+Backup status.
+
+Security events.
+
+Payment processing failures.
+
+Storage reconciliation errors.
+
+Add:
+
+Scheduled database backups.
+
+Object-storage backup strategy.
+
+Restore testing.
+
+Disaster recovery documentation.
+
+Backup retention configuration.
+
+Background-job retry policies.
+
+Error reporting.
+
+Operational alerts.
+
+A successful database backup does not mean the actual user files have been backed up. Monitor both independently.
+
+PART 11 — PERFORMANCE AND SCALABILITY
+Build for growth.
+
+Requirements:
+
+Database pagination.
+
+Indexed queries.
+
+Cursor-based pagination for very large file lists.
+
+Efficient file listing.
+
+Lazy loading.
+
+Background jobs.
+
+Queue-based processing.
+
+CDN delivery where appropriate.
+
+Direct storage transfers.
+
+Connection pooling.
+
+Efficient database transactions.
+
+Rate limits.
+
+Cache invalidation.
+
+Storage lifecycle policies.
+
+Database query monitoring.
+
+Do not load millions of file records into the browser at once.
+
+Do not read a 600 GB file into browser memory to calculate a checksum. Use streaming or provider-supported multipart checksums.
+
+Use a provider adapter so storage can be scaled or migrated without rewriting the whole platform.
+
+PART 12 — FINAL TESTING REQUIREMENTS
+Create a real automated test suite.
+
+Database tests
+User isolation.
+
+RLS policy enforcement.
+
+Role permissions.
+
+IP uniqueness.
+
+Concurrent registration.
+
+Concurrent quota reservations.
+
+Payment approval transactions.
+
+Storage ledger accuracy.
+
+Share permissions.
+
+Revoked share access.
+
+Expired share access.
+
+Upload tests
+Test files of different sizes, including:
+
+100 MB.
+
+1 GB.
+
+10 GB.
+
+50 GB.
+
+100 GB.
+
+200 GB.
+
+500 GB.
+
+600 GB, only if the configured provider supports it.
+
+Test:
+
+Network interruption.
+
+Browser refresh.
+
+Pause and resume.
+
+Retry.
+
+Cancellation.
+
+Expired upload sessions.
+
+Insufficient quota.
+
+Simultaneous uploads.
+
+Duplicate completion requests.
+
+Storage provider errors.
+
+Checksum verification.
+
+Quota release after failure.
+
+Use synthetic test files and a staging environment. Do not upload enormous test files to production or consume customer storage without authorization.
+
+Admin tests
+Every admin button.
+
+Every admin action.
+
+Unauthorized access.
+
+Role restrictions.
+
+Audit logging.
+
+Session revocation.
+
+Payment approval.
+
+Account suspension.
+
+Storage adjustment.
+
+Plan management.
+
+Maintenance mode.
+
+Sharing tests
+Share with another user.
+
+Shared with me.
+
+Shared by me.
+
+Viewer permission.
+
+Editor permission.
+
+Revocation.
+
+Expiration.
+
+Password-protected links.
+
+Download restrictions.
+
+PART 13 — IMPLEMENTATION ORDER
+Work in this order:
+
+Inspect existing application and produce a bug report.
+
+Audit current database and RLS policies.
+
+Design safe database migrations.
+
+Implement secure authentication and sessions.
+
+Implement IP binding and recovery.
+
+Implement storage provider abstraction.
+
+Implement multipart/resumable upload engine.
+
+Implement atomic quota reservations and accounting.
+
+Implement folders and file management.
+
+Implement sharing.
+
+Implement Secure Vault.
+
+Complete Super Admin operations.
+
+Implement monitoring and backup.
+
+Implement all UI states and responsive layouts.
+
+Run security, database, upload and regression tests.
+
+Do not skip earlier steps.
+
+FINAL ACCEPTANCE CONDITIONS
+CribeBase is not complete until:
+
+Every admin action works.
+
+Every user action works.
+
+RLS policies are tested.
+
+Private files remain private.
+
+One-IP-one-account enforcement works according to the configured policy.
+
+IP recovery works.
+
+Storage quota calculations are accurate.
+
+Uploads resume after interruptions.
+
+Large-file limits match actual infrastructure.
+
+50 GB PDFs can be uploaded when supported.
+
+600 GB videos can be uploaded only when the configured provider supports that object size.
+
+Sharing permissions are enforced server-side.
+
+No fake statistics or fake success messages remain.
+
+Existing customer data is preserved.
+
+If the current hosting or storage provider cannot meet a requirement, explicitly identify the limitation and implement the correct provider adapter or infrastructure migration plan. Never pretend a feature works when the infrastructure cannot support it.
+
+CribeBase must be a real, secure, scalable cloud-storage product—not a visual demo.
+
+© 2026 CribeBase. Founded, Owned, Developed & Managed by ROCANUL HASSAN.
+
+Three critical decisions before production
+600 GB individual uploads: Your current storage provider must support that size per object. A 600 GB account quota alone does not guarantee that a single 600 GB file can be uploaded.
+
+IP restriction: The strict policy can be implemented, but it may prevent people sharing the same Wi-Fi or mobile carrier IP from registering separately.
+
+RLS: RLS protects database access; it must be combined with backend authorization, private object storage, secure sessions, and signed URLs.
+
+Official technical references:
+
+Supabase file size limits
+
+Supabase resumable uploads
+
+Supabase upload security and policy checks
+
+My recommendation: build the storage-provider abstraction and quota engine before trying to fix the upload button. Otherwise, Bolt may make the interface look fixed while the underlying 600 GB upload limitation remains.
+
+This might also interest you.
+
+
+
+
+
+
+
+⋮⋮⋮⋮
+⋮⋮⋮⋮

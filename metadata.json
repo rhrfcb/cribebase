@@ -1,0 +1,6 @@
+{
+  "name": "CribeBase",
+  "description": "CribeBase Enterprise Cloud Storage & Super Admin Platform — Owned, Founded, Developed & Managed by ROCANUL HASSAN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
